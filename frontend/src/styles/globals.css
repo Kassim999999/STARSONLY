@@ -1,0 +1,127 @@
+:root {
+    --bg: #f8fbff;
+    --card: #ffffff;
+    --muted: #6b7280;
+    --brand: #0b6cf3;
+    --accent: #0a58d6;
+    --radius: 14px;
+    --shadow: 0 6px 18px rgba(12, 35, 64, 0.06);
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body,
+#root {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: var(--bg);
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 16px
+}
+
+.page-title {
+    margin: 0 0 16px 0;
+    font-weight: 700
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+/* buttons */
+.btn {
+    background: var(--brand);
+    border: none;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn.ghost {
+    background: transparent;
+    border: 1px solid #e6eefc;
+    color: var(--brand)
+}
+
+.mt {
+    margin-top: 12px
+}
+
+.muted {
+    color: var(--muted);
+}
+
+/* cart list */
+.cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px
+}
+
+.cart-item {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background: var(--card);
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: var(--shadow)
+}
+
+.cart-item img {
+    width: 92px;
+    height: 92px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-info .qty {
+    padding: 0 8px;
+    font-weight: 600
+}
+
+.cart-item-info button {
+    margin-right: 8px
+}
+
+/* forms */
+.checkout-form input,
+.admin-form input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #e6eefc;
+    background: #fff;
+}
+
+/* small helpers */
+.link {
+    background: none;
+    border: none;
+    color: var(--accent);
+    cursor: pointer;
+    padding: 0;
+    margin-left: 8px
+}
+
+/* product card (imported in product.css) */
